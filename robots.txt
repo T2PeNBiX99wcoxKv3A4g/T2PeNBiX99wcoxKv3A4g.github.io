@@ -1,0 +1,8 @@
+# Host-level rules for t2penbix99wcoxkv3a4g.github.io.
+# Crawlers read only this file for the whole domain, project pages included, so it must not
+# disallow anything the projects want indexed.
+User-agent: *
+Allow: /
+
+# Documentation sites under this domain; add one line per site that publishes a sitemap.
+Sitemap: https://t2penbix99wcoxkv3a4g.github.io/Cats-Blender-Plugin-Unofficial/sitemap.xml
